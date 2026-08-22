@@ -55,3 +55,8 @@ metadata:
       max_pages_to_process: 10
       ai_first_generation_enabled: false
   initial_prompt: Make a collection of sustainable fashion brands
+name: Sustainable Fashion
+website_repo: ever-works/sustainable-fashion-website
+deployProvider: k8s
+activity_sync:
+  mode: pull
