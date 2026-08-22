@@ -27,7 +27,10 @@ settings:
     hero_badge_text: Ethical & Eco-Conscious Brands
     hero_title: Discover
     hero_title_gradient: Sustainable Fashion
-    hero_description: A curated collection of sustainable fashion brands — womenswear, activewear, footwear, accessories, denim, basics and more — that put people and the planet first, organized by category so you can shop with intention.
+    hero_description: A curated collection of sustainable fashion brands —
+      womenswear, activewear, footwear, accessories, denim, basics and more —
+      that put people and the planet first, organized by category so you can
+      shop with intention.
   footer:
     subscribe_enabled: true
     version_enabled: true
